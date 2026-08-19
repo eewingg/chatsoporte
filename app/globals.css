@@ -1,0 +1,18 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-background: oklch(0.97 0.01 220);
+  --color-foreground: oklch(0.25 0.03 250);
+  --color-card: oklch(1 0 0);
+  --color-card-foreground: oklch(0.25 0.03 250);
+  --color-primary: oklch(0.38 0.12 255);
+  --color-primary-foreground: oklch(1 0 0);
+  --color-muted-foreground: oklch(0.48 0.03 250);
+  --color-border: oklch(0.88 0.02 240);
+  --color-input: oklch(0.82 0.025 240);
+  --color-ring: oklch(0.55 0.13 255);
+  --font-sans: Arial, Helvetica, sans-serif;
+}
+
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--color-background); color: var(--color-foreground); }
